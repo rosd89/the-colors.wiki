@@ -17,7 +17,7 @@
     - 현 이미지에 index에 맞게 active 효과
     - 버튼 클릭시 인디케이터 active 수정
 
-# 실행
+### 실행
     - auto play 설정(자동으로 실행, ms로 시간 설정)
     - obj를 인자로 넘겨서 new Slide(obj); 로 실행
     - obj에 모든 값을 넣고 obj를 인자값으로 전달
