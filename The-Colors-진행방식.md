@@ -22,7 +22,7 @@ The Colors는 작은 프로젝트를 진행하면서 프로젝트를 만들어�
 이렇게 진행하는 이유는 매일 자기 코드만 보고 일을 할 수 없고 리뷰라는 어렵게만 느껴지는 것에 익숙해지고 서로의 코드를 보면서 프로그램을 구현하는 방법에는 다양한 방법과 시도가 있다는 것을 알기위해서 입니다. 리뷰라는 것은 질문이 될수도 있고, 더 나은 의견을 제시 할 수 있으며 이를 통해 코드를 바탕으로 토론하고 프로젝트를 위한 커뮤니케이션을 하는 방법들을 시작합니다.
 
 후기
-- [프로젝트1 후기](https://github.com/rosd89/the-colors/wiki/%5Bchoiminji%5D%5B%235F4B8B---%ED%9A%8C%EA%B3%A0%5D-Vending-Machine)
- - [프로젝트2 후기](https://github.com/rosd89/the-colors/wiki/%5Bchoiminji%5D%5B%23C5D5CB-%ED%9A%8C%EA%B3%A0%5D-Calculator)
- - [프로젝트3 후기](https://github.com/rosd89/the-colors/wiki/%5Bchoiminji%5D%5B%2385AF4B%ED%9A%8C%EA%B3%A0%5D-Carousel)
+- [프로젝트1 참여자 후기](https://github.com/rosd89/the-colors/wiki/%5Bchoiminji%5D%5B%235F4B8B---%ED%9A%8C%EA%B3%A0%5D-Vending-Machine)
+ - [프로젝트2 참여자 후기](https://github.com/rosd89/the-colors/wiki/%5Bchoiminji%5D%5B%23C5D5CB-%ED%9A%8C%EA%B3%A0%5D-Calculator)
+ - [프로젝트3 참여자 후기](https://github.com/rosd89/the-colors/wiki/%5Bchoiminji%5D%5B%2385AF4B%ED%9A%8C%EA%B3%A0%5D-Carousel)
 
