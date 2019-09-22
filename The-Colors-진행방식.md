@@ -12,8 +12,17 @@ The Colors는 작은 프로젝트를 진행하면서 프로젝트를 만들어�
 
 * 4주차 회고 및 코드 리펙토링
 
-1주차는 만들어야 할 프로젝트의 [요구사항](https://github.com/rosd89/the-colors/wiki/%5B%23C5D5CB%5D-Calculator)을 확인하여 일감을 정리하고 기획서 및 스케쥴을 정리합니다. 
+1주차는 만들어야 할 프로젝트의 [요구사항](https://github.com/rosd89/the-colors/wiki/%5B%23C5D5CB%5D-Calculator)을 확인하여 일감을 정리하고 기획서 및 스케쥴을 정리합니다. 이 과정이 완료되지 않으면 개발단계로 진행되지 않습니다. 이 프로젝트에서 가장 중요한 과정이자 프로젝트를 완성하기 위해서는 기획 및 요구사항 정리는 필수조건입니다.
+
+2, 3주차는 1주차에서 만든 스케쥴을 기반으로 개발에 투입됩니다. 
+
+4주차는 개발을 진행하면서 보완하고자 하는 내용을 수정 및 프로젝트에 대한 회고를 진행합니다. 
 
 프로젝트는 3인 1조로 진행이 되고 서로가 서로의 코드를 리뷰하면서 진행합니다. 
 이렇게 진행하는 이유는 매일 자기 코드만 보고 일을 할 수 없고 리뷰라는 어렵게만 느껴지는 것에 익숙해지고 서로의 코드를 보면서 프로그램을 구현하는 방법에는 다양한 방법과 시도가 있다는 것을 알기위해서 입니다. 리뷰라는 것은 질문이 될수도 있고, 더 나은 의견을 제시 할 수 있으며 이를 통해 코드를 바탕으로 토론하고 프로젝트를 위한 커뮤니케이션을 하는 방법들을 시작합니다.
+
+후기
+- [프로젝트1 후기](https://github.com/rosd89/the-colors/wiki/%5Bchoiminji%5D%5B%235F4B8B---%ED%9A%8C%EA%B3%A0%5D-Vending-Machine)
+ - [프로젝트2 후기](https://github.com/rosd89/the-colors/wiki/%5Bchoiminji%5D%5B%23C5D5CB-%ED%9A%8C%EA%B3%A0%5D-Calculator)
+ - [프로젝트3 후기](https://github.com/rosd89/the-colors/wiki/%5Bchoiminji%5D%5B%2385AF4B%ED%9A%8C%EA%B3%A0%5D-Carousel)
 
